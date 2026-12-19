@@ -7,6 +7,7 @@
 [![Docs Deploy](https://github.com/muhammad-fiaz/json-c/actions/workflows/deploy.yml/badge.svg)](https://github.com/muhammad-fiaz/json-c/actions/workflows/deploy.yml)
 [![License](https://img.shields.io/github/license/muhammad-fiaz/json-c)](LICENSE)
 [![Platforms](https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos-blue)]()
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 **A lightweight, modular, dependency-free JSON library for C/C++.**
 
@@ -50,20 +51,20 @@ The full installation guide lives in the docs site and covers source builds, CMa
 #include <jsonc/jsonc.h>
 
 int main(void) {
-		jsonc_error error;
-		jsonc_value *value = jsonc_parse_string("{\"ok\":true}", &error);
-		if (value == NULL) {
-				return 1;
-		}
+ jsonc_error error;
+ jsonc_value *value = jsonc_parse_string("{\"ok\":true}", &error);
+ if (value == NULL) {
+ return 1;
+ }
 
-		char *text = jsonc_stringify(value, JSONC_FORMAT_PRETTY, NULL);
-		if (text != NULL) {
-				puts(text);
-				jsonc_free_string(text, NULL);
-		}
+ char *text = jsonc_stringify(value, JSONC_FORMAT_PRETTY, NULL);
+ if (text != NULL) {
+ puts(text);
+ jsonc_free_string(text, NULL);
+ }
 
-		jsonc_value_destroy(value);
-		return 0;
+ jsonc_value_destroy(value);
+ return 0;
 }
 ```
 
@@ -93,3 +94,7 @@ json-c is intended to build cleanly with mainstream C and C++ toolchains, includ
 ## License
 
 MIT License - see [LICENSE](LICENSE) for details.
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
